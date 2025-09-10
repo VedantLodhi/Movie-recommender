@@ -22,4 +22,3 @@ The system leverages movie metadata, user ratings, and content features to provi
 
 ---
 
-## 🔹 Project Structure
